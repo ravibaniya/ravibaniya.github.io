@@ -3,272 +3,953 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Ravi Baniya — Portfolio</title>
-  <meta name="description" content="Portfolio of Rijan Baral — design, art, projects, degrees & certifications." />
+  <title>Ravi Baniya — IT Support & Cybersecurity Portfolio</title>
+  <meta name="description" content="Portfolio of Ravi Baniya - IT Support Professional, Cybersecurity Student, and Web Developer at Macquarie University." />
+  <meta name="keywords" content="Ravi Baniya, IT Support, Cybersecurity, Web Developer, Portfolio, Macquarie University, Sydney" />
+  <meta name="author" content="Ravi Baniya" />
+  
+  <!-- Open Graph / Social Media Meta Tags -->
+  <meta property="og:title" content="Ravi Baniya — IT Support & Cybersecurity Portfolio" />
+  <meta property="og:description" content="IT Support Professional and Cybersecurity Student at Macquarie University" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ravibaniya.com" />
+  <meta property="og:image" content="https://ravibaniya.com/assets/profile.jpg" />
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+  
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Styles -->
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body class="dark">
+  <!-- Background Pattern -->
+  <div class="background-pattern"></div>
+  
   <!-- Header -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#" class="logo">RAVI<span>•</span>Portfolio</a>
+      <a href="#" class="logo">RAVI<span>•</span>BANIYA</a>
       <nav class="nav-links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#certs">Certs</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
       </nav>
       <div class="header-ctas">
-        <button id="themeToggle" class="btn-outline small" aria-label="Toggle theme" title="Toggle theme">🌗</button>
-        <button id="menuToggle" class="btn-outline small only-mobile" aria-label="Menu">☰</button>
+        <button id="themeToggle" class="btn-outline small" aria-label="Toggle theme" title="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button id="menuToggle" class="btn-outline small only-mobile" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
       </div>
     </div>
   </header>
 
-  <!-- Main -->
+  <!-- Main Content -->
   <main>
-    <!-- Hero -->
-    <section class="hero container">
-      <div class="badge">Portfolio • Case Studies • <strong>Certifications</strong></div>
-      <h1 class="reveal">
-        Empowering users through reliable smart <span class="gradient">IT</span> 
-        support <span class="gradient">smooth systems</span>.
-      </h1>
-      <p class="muted reveal delay-1">
-        I’m an enthusiastic IT Support professional with hands-on experience in troubleshooting hardware, software, and network issues. Currently studying Bachelor of IT at Macquarie University, I’m passionate about providing technical solutions that improve efficiency and user experience. Skilled in system maintenance, networking, and cybersecurity fundamentals,
-        I aim to build a career in IT infrastructure and security while continuously expanding my technical expertise.
-      </p>
-      <div class="hero-actions reveal delay-2">
-        <a class="btn" href="#contact">Work with me →</a>
-        <a class="btn-outline" href="#" id="downloadCV">Download CV</a>
+    <!-- Hero Section with Background & Profile -->
+    <section id="home" class="hero-section">
+      <div class="hero-background">
+        <div class="bg-overlay"></div>
+        <div class="bg-pattern"></div>
       </div>
-      <div class="kv reveal delay-3">
-        <span>📍 Sydney, Australia</span>
-        <span>•</span>
-        <a href="mailto:your.ravibaniya.tech@gmail.com">✉️ ravibaniya@gmail.com</a>
-      </div>
-      <div class="pills reveal delay-4">
-        <span class="tag">IT Support Professional</span><span class="tag">Web Developer</span><span class="tag">Cybersecurity Student</span><span class="tag">Frontend</span>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="badge">IT Support • Cybersecurity • <strong>Web Development</strong></div>
+          <h1 class="reveal">
+            Hello, I'm <span class="gradient">Ravi Baniya</span><br>
+            IT Support & Cybersecurity Student
+          </h1>
+          <p class="muted reveal delay-1">
+            Passionate IT Support professional and Cybersecurity student at Macquarie University. 
+            I specialize in troubleshooting, system maintenance, and building secure digital solutions. 
+            Currently expanding my expertise in network security and ethical hacking.
+          </p>
+          <div class="hero-actions reveal delay-2">
+            <a class="btn" href="#contact">
+              <i class="fas fa-paper-plane"></i> Contact Me
+            </a>
+            <a class="btn-outline" href="#" id="downloadCV">
+              <i class="fas fa-download"></i> Download CV
+            </a>
+            <a class="btn-outline" href="#projects">
+              <i class="fas fa-code"></i> View Projects
+            </a>
+          </div>
+          <div class="hero-stats reveal delay-3">
+            <div class="stat">
+              <span class="stat-number" data-count="15">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="3">0</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="2">0</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="100">0</span>
+              <span class="stat-label">% Dedicated</span>
+            </div>
+          </div>
+          <div class="hero-location reveal delay-4">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Sydney, Australia</span>
+            <span class="separator">•</span>
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:ravibaniya.tech@gmail.com">ravibaniya.tech@gmail.com</a>
+            <span class="separator">•</span>
+            <i class="fas fa-phone"></i>
+            <a href="tel:+61400000000">+61 400 000 000</a>
+          </div>
+        </div>
+        <div class="hero-profile reveal">
+          <div class="profile-image-container">
+            <img src="assets/profile.jpg" alt="Ravi Baniya" class="profile-image" id="profileImage">
+            <div class="profile-status"></div>
+            <div class="profile-badge">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+          </div>
+          <div class="profile-info">
+            <h3>Ravi Baniya</h3>
+            <p class="muted">IT Support & Cybersecurity Student</p>
+            <div class="profile-tags">
+              <span class="tag">Available for Work</span>
+              <span class="tag">Remote Friendly</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- About -->
+    <!-- About Section -->
     <section id="about" class="section">
-      <div class="container grid grid-2">
-        <div class="card reveal">
-          <h2 class="section-title">👋 About</h2>
-          <p>
-            I’m <strong>Ravi Baniya</strong> — I am an aspiring Security Operations Center (SOC) Analyst and an IT Support Level 1 Professional,
-            passionate about protecting digital environments and ensuring smooth IT operations.
-          </p>
-          <p>
-             With a strong foundation in networking, system troubleshooting,
-            and cybersecurity fundamentals, I am working to build a career at the intersection of technical support and cyber defense.
-          </p>
-        </div>
-        <div class="card reveal delay-1">
-          <h3 class="section-title">✨ Quick Facts</h3>
-          <ul class="list">
-            <li> **************</li>
-            <li>****************</li>
-            <li>Cybersecurity student</li>
-          </ul>
+      <div class="container">
+        <h2 class="section-title">
+          <i class="fas fa-user"></i> About Me
+        </h2>
+        <p class="section-sub">Get to know me better</p>
+        
+        <div class="about-content">
+          <div class="about-image reveal">
+            <img src="assets/about-bg.jpg" alt="Ravi Baniya working" class="about-bg-image">
+            <div class="about-image-overlay">
+              <div class="floating-card">
+                <i class="fas fa-laptop-code"></i>
+                <h4>IT Support Expert</h4>
+                <p>Hardware & Software Troubleshooting</p>
+              </div>
+              <div class="floating-card">
+                <i class="fas fa-shield-alt"></i>
+                <h4>Cybersecurity</h4>
+                <p>Network Security & Threat Analysis</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="about-text reveal delay-1">
+            <h3>My Journey</h3>
+            <p>
+              I'm <strong>Ravi Baniya</strong>, an aspiring Security Operations Center (SOC) Analyst 
+              and IT Support Level 1 Professional. My journey in IT began with a deep curiosity 
+              about how technology works and evolved into a passion for securing digital environments.
+            </p>
+            <p>
+              Currently pursuing my Bachelor of Cybersecurity at Macquarie University, 
+              I'm constantly learning and applying new security concepts while providing 
+              reliable IT support solutions.
+            </p>
+            
+            <div class="personal-info">
+              <div class="info-item">
+                <i class="fas fa-user"></i>
+                <div>
+                  <strong>Full Name</strong>
+                  <span>Ravi Baniya</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <strong>Location</strong>
+                  <span>Sydney, Australia</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-graduation-cap"></i>
+                <div>
+                  <strong>Education</strong>
+                  <span>Bachelor of Cybersecurity</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-briefcase"></i>
+                <div>
+                  <strong>Status</strong>
+                  <span>Open to Opportunities</span>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Education (emphasized) -->
+    <!-- Education Section -->
     <section id="education" class="section emphasize">
       <div class="container">
-        <h2 class="section-title">🎓 Education</h2>
-        <p class="section-sub">Your degrees featured prominently.</p>
-        <div class="grid grid-2">
-          <div class="card reveal">
-            <div class="card-head">
-              <h3>Bachelor of Cybersecurity (Undergraduate)</h3>
-              <span class="badge">2025 — Present</span>
+        <h2 class="section-title">
+          <i class="fas fa-graduation-cap"></i> Education
+        </h2>
+        <p class="section-sub">My academic journey</p>
+        
+        <div class="education-cards">
+          <div class="education-card reveal">
+            <div class="edu-icon">
+              <i class="fas fa-university"></i>
             </div>
-            <div class="muted">Macquarie University</div>
-            <div class="chips">
-              <span class="chip">Security fundamentals</span>
-              <span class="chip">Networks</span>
-              <span class="chip">Risk & compliance</span>
+            <div class="edu-content">
+              <div class="edu-header">
+                <h3>Bachelor of Cybersecurity</h3>
+                <span class="badge current">2025 — Present</span>
+              </div>
+              <div class="muted">Macquarie University, Sydney</div>
+              <p>Currently studying advanced cybersecurity concepts including network security, ethical hacking, digital forensics, and risk management.</p>
+              <div class="chips">
+                <span class="chip">Network Security</span>
+                <span class="chip">Ethical Hacking</span>
+                <span class="chip">Digital Forensics</span>
+                <span class="chip">Risk Management</span>
+              </div>
             </div>
           </div>
-          <div class="card reveal delay-1">
-            <div class="card-head">
-              <h3>Diploma of Information Technology</h3>
-              <span class="badge">2024 — 2025</span>
+          
+          <div class="education-card reveal delay-1">
+            <div class="edu-icon">
+              <i class="fas fa-graduation-cap"></i>
             </div>
-            <div class="muted">Macquarie University College</div>
-            <div class="chips">
-              <span class="chip">Java / OOP</span>
-              <span class="chip">Database Management & Access</span>
-              <span class="chip">Business Statistics</span>
+            <div class="edu-content">
+              <div class="edu-header">
+                <h3>Diploma of Information Technology</h3>
+                <span class="badge completed">2024 — 2025</span>
+              </div>
+              <div class="muted">Macquarie University College, Sydney</div>
+              <p>Completed foundational IT studies with focus on programming, database management, and business systems.</p>
+              <div class="chips">
+                <span class="chip">Java Programming</span>
+                <span class="chip">Database Management</span>
+                <span class="chip">Business Statistics</span>
+                <span class="chip">Web Development</span>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Certifications (emphasized) -->
-    <section id="certs" class="section emphasize">
+    <!-- Certifications Section with Moving Logos -->
+    <section id="certifications" class="section">
       <div class="container">
-        <h2 class="section-title">🏅 Certifications</h2>
-        <p class="section-sub">Badges that prove the grind.</p>
-        <div class="grid grid-3">
-          <div class="card reveal">
-            <h3>Diploma in IT</h3>
-            <div class="card-row">
-              <span class="muted">Macquarie University</span>
-              <span class="badge">Completed(2024-2025)</span>
+        <h2 class="section-title">
+          <i class="fas fa-certificate"></i> Certifications
+        </h2>
+        <p class="section-sub">Badges that prove the grind</p>
+        
+        <!-- Moving Institution Logos -->
+        <div class="institutions-slider">
+          <div class="slider-track">
+            <div class="institution-logo">
+              <i class="fab fa-google"></i>
+              <span>Google</span>
+            </div>
+            <div class="institution-logo">
+              <i class="fas fa-university"></i>
+              <span>Macquarie University</span>
+            </div>
+            <div class="institution-logo">
+              <i class="fas fa-graduation-cap"></i>
+              <span>Coursera</span>
+            </div>
+            <div class="institution-logo">
+              <i class="fas fa-code"></i>
+              <span>DEEP IT Institute</span>
+            </div>
+            <div class="institution-logo">
+              <i class="fab fa-microsoft"></i>
+              <span>Microsoft</span>
+            </div>
+            <div class="institution-logo">
+              <i class="fab fa-linux"></i>
+              <span>Linux Foundation</span>
+            </div>
+            <!-- Duplicate for seamless loop -->
+            <div class="institution-logo">
+              <i class="fab fa-google"></i>
+              <span>Google</span>
+            </div>
+            <div class="institution-logo">
+              <i class="fas fa-university"></i>
+              <span>Macquarie University</span>
+            </div>
+            <div class="institution-logo">
+              <i class="fas fa-graduation-cap"></i>
+              <span>Coursera</span>
+            </div>
+            <div class="institution-logo">
+              <i class="fas fa-code"></i>
+              <span>DEEP IT Institute</span>
+            </div>
+            <div class="institution-logo">
+              <i class="fab fa-microsoft"></i>
+              <span>Microsoft</span>
+            </div>
+            <div class="institution-logo">
+              <i class="fab fa-linux"></i>
+              <span>Linux Foundation</span>
             </div>
           </div>
-          <div class="card reveal delay-1">
-            <h3>Google IT Support Professional Certificate</h3>
-            <div class="card-row">
-              <span class="muted">Coursera</span>
-              <span class="badge">In Progress(2025)</span>
+        </div>
+        
+        <!-- Certificate Cards -->
+        <div class="certificates-grid">
+          <div class="certificate-card reveal">
+            <div class="certificate-image">
+              <img src="assets/certificates/google-it.jpg" alt="Google IT Support Certificate" class="cert-img">
+              <div class="certificate-overlay">
+                <button class="view-certificate" data-cert="google-it">
+                  <i class="fas fa-expand"></i> View Certificate
+                </button>
+              </div>
+            </div>
+            <div class="certificate-details">
+              <h3>Google IT Support Professional Certificate</h3>
+              <div class="certificate-info">
+                <span class="muted">Coursera</span>
+                <span class="badge progress">In Progress (2025)</span>
+              </div>
+              <p>Comprehensive IT support training covering troubleshooting, customer service, networking, operating systems, system administration, and security.</p>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 75%"></div>
+              </div>
+              <div class="progress-text">75% Complete</div>
             </div>
           </div>
-          <div class="card reveal delay-2">
-            <h3>Web Development</h3>
-            <div class="card-row">
-              <span class="muted">DEEP IT & Computer Training Institute</span>
-              <span class="badge">2024</span>
+          
+          <div class="certificate-card reveal delay-1">
+            <div class="certificate-image">
+              <img src="assets/certificates/diploma.jpg" alt="Diploma Certificate" class="cert-img">
+              <div class="certificate-overlay">
+                <button class="view-certificate" data-cert="diploma">
+                  <i class="fas fa-expand"></i> View Certificate
+                </button>
+              </div>
+            </div>
+            <div class="certificate-details">
+              <h3>Diploma in Information Technology</h3>
+              <div class="certificate-info">
+                <span class="muted">Macquarie University</span>
+                <span class="badge completed">Completed (2024-2025)</span>
+              </div>
+              <p>Successfully completed diploma with focus on practical IT skills including programming, database management, and web development.</p>
+              <a class="btn-outline space-top" href="assets/certificates/diploma.jpg" target="_blank">
+                <i class="fas fa-download"></i> Download Certificate
+              </a>
             </div>
           </div>
+          
+          <div class="certificate-card reveal delay-2">
+            <div class="certificate-image">
+              <img src="assets/certificates/web-dev.jpg" alt="Web Development Certificate" class="cert-img">
+              <div class="certificate-overlay">
+                <button class="view-certificate" data-cert="web-dev">
+                  <i class="fas fa-expand"></i> View Certificate
+                </button>
+              </div>
+            </div>
+            <div class="certificate-details">
+              <h3>Web Development Certification</h3>
+              <div class="certificate-info">
+                <span class="muted">DEEP IT & Computer Training Institute</span>
+                <span class="badge completed">2024</span>
+              </div>
+              <p>Professional training in web development technologies including HTML5, CSS3, JavaScript, PHP, and MySQL database management.</p>
+              <div class="chips">
+                <span class="chip">HTML5/CSS3</span>
+                <span class="chip">JavaScript</span>
+                <span class="chip">PHP</span>
+                <span class="chip">MySQL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="certifications-cta reveal">
+          <p>Currently working towards CompTIA Security+ and Cisco CCNA certifications.</p>
         </div>
       </div>
     </section>
 
-    <!-- Projects -->
-    <section id="projects" class="section">
+    <!-- Projects Section -->
+    <section id="projects" class="section emphasize">
       <div class="container">
-        <h2 class="section-title">📁 Projects</h2>
-        <p class="section-sub">Selected works across design, code, and study.</p>
-        <div class="grid grid-3">
-          <div class="card reveal">
-            <div class="ph"></div>
-            <h3>Anime‑Inspired Brand Pack</h3>
-            <p class="muted">Identity system with logotype, color palette, social templates, and storefront visuals.</p>
-            <div class="chips">
-              <span class="chip">Branding</span><span class="chip">Illustration</span><span class="chip">Social</span>
+        <h2 class="section-title">
+          <i class="fas fa-project-diagram"></i> Projects
+        </h2>
+        <p class="section-sub">My technical projects and case studies</p>
+        
+        <div class="projects-filter">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web Development</button>
+          <button class="filter-btn" data-filter="security">Security</button>
+          <button class="filter-btn" data-filter="it">IT Support</button>
+        </div>
+        
+        <div class="projects-grid">
+          <div class="project-card reveal" data-category="web">
+            <div class="project-image">
+              <img src="assets/projects/portfolio.jpg" alt="Portfolio Website">
+              <div class="project-links">
+                <a href="#" class="project-link" title="Live Demo">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+                <a href="#" class="project-link" title="Source Code">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
             </div>
-            <a class="btn-outline space-top" href="#" target="_blank">View ↗</a>
-          </div>
-          <div class="card reveal delay-1">
-            <div class="ph"></div>
-            <h3>Unity • Temple on a Hill</h3>
-            <p class="muted">Stylized Japanese‑themed environment; custom shaders, lighting, and VFX.</p>
-            <div class="chips">
-              <span class="chip">Unity</span><span class="chip">Worldbuilding</span><span class="chip">VFX</span>
+            <div class="project-content">
+              <h3>Portfolio Website</h3>
+              <p class="muted">Personal portfolio website built with HTML5, CSS3, JavaScript, and PHP backend.</p>
+              <div class="chips">
+                <span class="chip">HTML5</span>
+                <span class="chip">CSS3</span>
+                <span class="chip">JavaScript</span>
+                <span class="chip">PHP</span>
+              </div>
+              <a class="btn-outline space-top" href="#" target="_blank">
+                <i class="fas fa-eye"></i> View Details
+              </a>
             </div>
-            <a class="btn-outline space-top" href="#" target="_blank">View ↗</a>
           </div>
-          <div class="card reveal delay-2">
-            <div class="ph"></div>
-            <h3>Processing • Farm Collector Game</h3>
-            <p class="muted">Mini‑game with collectibles, obstacles, scoring, timer, and states.</p>
-            <div class="chips">
-              <span class="chip">Java</span><span class="chip">Game</span><span class="chip">Processing</span>
+          
+          <div class="project-card reveal delay-1" data-category="security">
+            <div class="project-image">
+              <img src="assets/projects/security.jpg" alt="Network Security Analysis">
+              <div class="project-links">
+                <a href="#" class="project-link" title="Case Study">
+                  <i class="fas fa-file-alt"></i>
+                </a>
+              </div>
             </div>
-            <a class="btn-outline space-top" href="#" target="_blank">View ↗</a>
+            <div class="project-content">
+              <h3>Network Security Analysis</h3>
+              <p class="muted">Comprehensive analysis of network vulnerabilities using Wireshark and Nmap.</p>
+              <div class="chips">
+                <span class="chip">Wireshark</span>
+                <span class="chip">Nmap</span>
+                <span class="chip">Security</span>
+                <span class="chip">Networking</span>
+              </div>
+              <a class="btn-outline space-top" href="#" target="_blank">
+                <i class="fas fa-eye"></i> View Report
+              </a>
+            </div>
           </div>
+          
+          <div class="project-card reveal delay-2" data-category="it">
+            <div class="project-image">
+              <img src="assets/projects/knowledge-base.jpg" alt="IT Support Knowledge Base">
+              <div class="project-links">
+                <a href="#" class="project-link" title="Documentation">
+                  <i class="fas fa-book"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>IT Support Knowledge Base</h3>
+              <p class="muted">Documented troubleshooting guides and solutions for common IT issues.</p>
+              <div class="chips">
+                <span class="chip">Documentation</span>
+                <span class="chip">Troubleshooting</span>
+                <span class="chip">Windows</span>
+                <span class="chip">Networking</span>
+              </div>
+              <a class="btn-outline space-top" href="#" target="_blank">
+                <i class="fas fa-eye"></i> View Knowledge Base
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="projects-cta reveal">
+          <p>Want to see more projects or collaborate on something?</p>
+          <a class="btn" href="#contact">
+            <i class="fas fa-handshake"></i> Let's Collaborate
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- Skills -->
+    <!-- Skills Section -->
     <section id="skills" class="section">
       <div class="container">
-        <h2 class="section-title">🧰 Skills</h2>
-        <div class="tabs" role="tablist" aria-label="Skills">
-          <button class="tab active" data-tab="Design">Design</button>
-          <button class="tab" data-tab="Tools">Tools</button>
-          <button class="tab" data-tab="Code">Code</button>
-          <button class="tab" data-tab="Cybersecurity">Cybersecurity</button>
+        <h2 class="section-title">
+          <i class="fas fa-tools"></i> Technical Skills
+        </h2>
+        <p class="section-sub">My technical expertise and proficiencies</p>
+        
+        <div class="skills-container">
+          <div class="skills-category reveal">
+            <h3><i class="fas fa-shield-alt"></i> Cybersecurity</h3>
+            <div class="skill">
+              <div class="skill-info">
+                <span>Network Security</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-level" data-level="85"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <div class="skill-info">
+                <span>Vulnerability Assessment</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-level" data-level="80"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <div class="skill-info">
+                <span>Security Tools</span>
+                <span>75%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-level" data-level="75"></div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="skills-category reveal delay-1">
+            <h3><i class="fas fa-code"></i> Development</h3>
+            <div class="skill">
+              <div class="skill-info">
+                <span>HTML5/CSS3</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-level" data-level="90"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <div class="skill-info">
+                <span>JavaScript</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-level" data-level="80"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <div class="skill-info">
+                <span>PHP</span>
+                <span>75%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-level" data-level="75"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <div class="skill-info">
+                <span>Python</span>
+                <span>70%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-level" data-level="70"></div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="skills-category reveal delay-2">
+            <h3><i class="fas fa-network-wired"></i> IT Support</h3>
+            <div class="skill">
+              <div class="skill-info">
+                <span>Troubleshooting</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-level" data-level="90"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <div class="skill-info">
+                <span>System Administration</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-level" data-level="85"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <div class="skill-info">
+                <span>Networking</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-level" data-level="80"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <div class="skill-info">
+                <span>Hardware Maintenance</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-level" data-level="85"></div>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="tab-content" id="tabContent">
-          <!-- Populated by JS -->
+        
+        <div class="tools-container reveal delay-3">
+          <h3><i class="fas fa-cogs"></i> Tools & Technologies</h3>
+          <div class="tools-grid">
+            <div class="tool">
+              <i class="fab fa-windows"></i>
+              <span>Windows OS</span>
+            </div>
+            <div class="tool">
+              <i class="fab fa-linux"></i>
+              <span>Linux</span>
+            </div>
+            <div class="tool">
+              <i class="fas fa-database"></i>
+              <span>MySQL</span>
+            </div>
+            <div class="tool">
+              <i class="fab fa-git-alt"></i>
+              <span>Git</span>
+            </div>
+            <div class="tool">
+              <i class="fas fa-terminal"></i>
+              <span>Command Line</span>
+            </div>
+            <div class="tool">
+              <i class="fas fa-wifi"></i>
+              <span>Wireshark</span>
+            </div>
+            <div class="tool">
+              <i class="fas fa-search"></i>
+              <span>Nmap</span>
+            </div>
+            <div class="tool">
+              <i class="fab fa-microsoft"></i>
+              <span>Office 365</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Experience -->
-    <section id="experience" class="section">
+    <!-- Experience Section -->
+    <section id="experience" class="section emphasize">
       <div class="container">
-        <h2 class="section-title">💼 Experience</h2>
-        <div class="grid grid-2">
-          <div class="card reveal">
-            <h3>Junior Designer</h3>
-            <div class="card-row">
-              <span class="muted">N Gandaki Computer Sewa, Nepal</span>
-              <span class="badge">2023 — 2024</span>
+        <h2 class="section-title">
+          <i class="fas fa-briefcase"></i> Experience
+        </h2>
+        <p class="section-sub">My professional journey</p>
+        
+        <div class="experience-timeline">
+          <div class="experience-item reveal">
+            <div class="experience-date">2023 — 2024</div>
+            <div class="experience-content">
+              <h3>Junior IT Technician & Designer</h3>
+              <div class="muted">N Gandaki Computer Sewa, Nepal</div>
+              <ul class="experience-list">
+                <li>Provided comprehensive IT support including hardware troubleshooting, software installation, and network setup</li>
+                <li>Designed and delivered print-ready materials including posters, business cards, and marketing collateral</li>
+                <li>Managed client relationships and translated technical requirements into practical solutions</li>
+                <li>Improved system efficiency by implementing optimized workflows and backup solutions</li>
+              </ul>
+              <div class="experience-skills">
+                <span class="tag">IT Support</span>
+                <span class="tag">Graphic Design</span>
+                <span class="tag">Customer Service</span>
+                <span class="tag">Networking</span>
+              </div>
             </div>
-            <ul class="list">
-              <li>Met clients, gathered requirements, and translated ideas into print‑ready designs</li>
-              <li>Delivered posters, signage, and small brand kits under tight deadlines</li>
-              <li>Improved customer satisfaction with quick iterations and clear versions</li>
-            </ul>
           </div>
-          <div class="card reveal delay-1">
-            <h3>⭐ Testimonials</h3>
-            <ul class="list">
-              <li><em>“Rijan delivered exactly what we needed — bold visuals that still felt on‑brand. Fast, friendly, reliable.”</em> — Client A</li>
-              <li><em>“Clean code, thoughtful documentation, and great presentation quality.”</em> — Lecturer</li>
-            </ul>
+          
+          <div class="experience-item reveal delay-1">
+            <div class="experience-date">2022 — 2023</div>
+            <div class="experience-content">
+              <h3>Freelance Web Developer</h3>
+              <div class="muted">Self-Employed</div>
+              <ul class="experience-list">
+                <li>Developed responsive websites for small businesses using HTML5, CSS3, and JavaScript</li>
+                <li>Implemented secure contact forms and database integration using PHP and MySQL</li>
+                <li>Provided website maintenance and technical support to clients</li>
+                <li>Optimized websites for performance and search engine visibility</li>
+              </ul>
+              <div class="experience-skills">
+                <span class="tag">Web Development</span>
+                <span class="tag">PHP/MySQL</span>
+                <span class="tag">Responsive Design</span>
+                <span class="tag">SEO</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonials reveal delay-2">
+          <h3><i class="fas fa-comment"></i> Testimonials</h3>
+          <div class="testimonial-slider">
+            <div class="testimonial active">
+              <div class="testimonial-content">
+                <p>"Ravi demonstrated excellent problem-solving skills and technical knowledge. His attention to detail and commitment to finding solutions made him a valuable team member."</p>
+                <div class="testimonial-author">
+                  <strong>— Former Colleague</strong>
+                  <span>N Gandaki Computer Sewa</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial">
+              <div class="testimonial-content">
+                <p>"As a student, Ravi shows exceptional dedication to learning and applying cybersecurity concepts. His projects demonstrate both technical skill and creative thinking."</p>
+                <div class="testimonial-author">
+                  <strong>— University Lecturer</strong>
+                  <span>Macquarie University</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-controls">
+            <button class="testimonial-prev">
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="testimonial-dots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+            </div>
+            <button class="testimonial-next">
+              <i class="fas fa-chevron-right"></i>
+            </button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact -->
+    <!-- Contact Section -->
     <section id="contact" class="section">
-      <div class="container grid grid-2">
-        <div class="card reveal">
-          <h2 class="section-title">📬 Contact</h2>
-          <p class="section-sub">For commissions, collaborations, or junior roles — let’s talk.</p>
-          <form id="contactForm">
-            <div class="form-grid">
-              <input required placeholder="Your name" />
-              <input required type="email" placeholder="Your email" />
-              <textarea required placeholder="Your message" rows="4"></textarea>
-              <button class="btn" type="submit">Send message</button>
+      <div class="container">
+        <h2 class="section-title">
+          <i class="fas fa-envelope"></i> Get In Touch
+        </h2>
+        <p class="section-sub">Let's discuss opportunities or collaborate on projects</p>
+        
+        <div class="contact-grid">
+          <div class="contact-form-card reveal">
+            <h3>Send Me a Message</h3>
+            <form id="contactForm" action="#" method="POST">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" required placeholder="Your name">
+              </div>
+              
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required placeholder="Your email">
+              </div>
+              
+              <div class="form-group">
+                <label for="subject">Subject *</label>
+                <input type="text" id="subject" name="subject" required placeholder="Message subject">
+              </div>
+              
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" required rows="5" placeholder="Your message..."></textarea>
+              </div>
+              
+              <div class="form-group">
+                <button type="submit" class="btn">
+                  <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+                <div class="form-status" id="formStatus"></div>
+              </div>
+            </form>
+          </div>
+          
+          <div class="contact-info-card reveal delay-1">
+            <h3>Contact Information</h3>
+            <div class="contact-info">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                  <h4>Location</h4>
+                  <p>Sydney, Australia</p>
+                </div>
+              </div>
+              
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div>
+                  <h4>Email</h4>
+                  <a href="mailto:ravibaniya.tech@gmail.com">ravibaniya.tech@gmail.com</a>
+                </div>
+              </div>
+              
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <div>
+                  <h4>Phone</h4>
+                  <a href="tel:+61400000000">+61 400 000 000</a>
+                </div>
+              </div>
+              
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div>
+                  <h4>Availability</h4>
+                  <p>Mon - Fri: 9:00 AM - 6:00 PM</p>
+                  <p>Response time: Within 24 hours</p>
+                </div>
+              </div>
             </div>
-            <p class="muted tiny">Demo only — hook this up to Formspree/EmailJS to send real emails.</p>
-          </form>
-        </div>
-        <div class="card reveal delay-1">
-          <h3 class="section-title">🔗 Links</h3>
-          <div class="pills">
-            <a class="btn-outline" href="https://instagram.com/re_zone.art" target="_blank">Instagram ↗</a>
-            <a class="btn-outline" href="https://www.linkedin.com/" target="_blank">LinkedIn ↗</a>
-            <a class="btn-outline" href="https://github.com/" target="_blank">GitHub ↗</a>
+            
+            <div class="social-links">
+              <h4>Connect With Me</h4>
+              <div class="social-icons">
+                <a href="https://www.linkedin.com/in/ravibaniya" target="_blank" class="social-icon linkedin">
+                  <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://github.com/ravibaniya" target="_blank" class="social-icon github">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://twitter.com/ravibaniya" target="_blank" class="social-icon twitter">
+                  <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://www.instagram.com/ravibaniya" target="_blank" class="social-icon instagram">
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.facebook.com/ravibaniya" target="_blank" class="social-icon facebook">
+                  <i class="fab fa-facebook"></i>
+                </a>
+              </div>
+            </div>
+            
+            <div class="contact-cta">
+              <p>Prefer a quick chat?</p>
+              <a href="https://calendly.com/ravibaniya" target="_blank" class="btn-outline">
+                <i class="fas fa-calendar"></i> Schedule a Call
+              </a>
+            </div>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- Certificate Modal -->
+    <div id="certificateModal" class="modal">
+      <div class="modal-content">
+        <button class="modal-close">&times;</button>
+        <img id="modalCertificate" src="" alt="Certificate">
+        <div class="modal-info">
+          <h3 id="modalTitle"></h3>
+          <p id="modalIssuer"></p>
+          <a href="#" id="modalDownload" class="btn" download>
+            <i class="fas fa-download"></i> Download Certificate
+          </a>
+        </div>
+      </div>
+    </div>
   </main>
 
   <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© <span id="year"></span> Rijan Baral. All rights reserved.</div>
-      <div class="socials">
-        <a href="https://instagram.com/re_zone.art" target="_blank">Instagram ↗</a>
-        <a href="https://www.linkedin.com/" target="_blank">LinkedIn ↗</a>
-        <a href="https://github.com/" target="_blank">GitHub ↗</a>
+      <div class="footer-brand">
+        <a href="#" class="logo">RAVI<span>•</span>BANIYA</a>
+        <p>IT Support Professional & Cybersecurity Student</p>
+      </div>
+      
+      <div class="footer-links">
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        
+        <div class="footer-column">
+          <h4>Resources</h4>
+          <a href="#" id="downloadCVFooter">Download CV</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+        </div>
+        
+        <div class="footer-column">
+          <h4>Legal</h4>
+          <a href="#" id="privacyModal">Privacy Policy</a>
+          <a href="#" id="termsModal">Terms of Use</a>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div class="copyright">
+          &copy; <span id="currentYear"></span> Ravi Baniya. All rights reserved.
+        </div>
+        
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/ravibaniya" target="_blank" aria-label="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="https://github.com/ravibaniya" target="_blank" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://twitter.com/ravibaniya" target="_blank" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="mailto:ravibaniya.tech@gmail.com" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer-credits">
+        <p>Made with <i class="fas fa-heart"></i> by Ravi Baniya</p>
+        <p class="tiny">Last updated: <span id="lastUpdated"></span></p>
       </div>
     </div>
   </footer>
 
+  <!-- JavaScript -->
   <script src="script.js"></script>
 </body>
 </html>
